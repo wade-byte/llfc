@@ -1,0 +1,53 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ALL_BUILD", "ALL_BUILD.vcxproj", "{8B1E0EA0-7460-37B7-8650-2628E534EF64}"
+	ProjectSection(ProjectDependencies) = postProject
+		{01C3FBF8-A0F6-3C43-8285-0C8129FA1CCE} = {01C3FBF8-A0F6-3C43-8285-0C8129FA1CCE}
+		{D2C4517D-D162-3D57-A87F-F75A3BAD8FDB} = {D2C4517D-D162-3D57-A87F-F75A3BAD8FDB}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ZERO_CHECK", "ZERO_CHECK.vcxproj", "{01C3FBF8-A0F6-3C43-8285-0C8129FA1CCE}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "llfc_server", "llfc_server.vcxproj", "{D2C4517D-D162-3D57-A87F-F75A3BAD8FDB}"
+	ProjectSection(ProjectDependencies) = postProject
+		{01C3FBF8-A0F6-3C43-8285-0C8129FA1CCE} = {01C3FBF8-A0F6-3C43-8285-0C8129FA1CCE}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|win32 = Debug|win32
+		Release|win32 = Release|win32
+		MinSizeRel|win32 = MinSizeRel|win32
+		RelWithDebInfo|win32 = RelWithDebInfo|win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8B1E0EA0-7460-37B7-8650-2628E534EF64}.Debug|win32.ActiveCfg = Debug|win32
+		{8B1E0EA0-7460-37B7-8650-2628E534EF64}.Release|win32.ActiveCfg = Release|win32
+		{8B1E0EA0-7460-37B7-8650-2628E534EF64}.MinSizeRel|win32.ActiveCfg = MinSizeRel|win32
+		{8B1E0EA0-7460-37B7-8650-2628E534EF64}.RelWithDebInfo|win32.ActiveCfg = RelWithDebInfo|win32
+		{01C3FBF8-A0F6-3C43-8285-0C8129FA1CCE}.Debug|win32.ActiveCfg = Debug|win32
+		{01C3FBF8-A0F6-3C43-8285-0C8129FA1CCE}.Debug|win32.Build.0 = Debug|win32
+		{01C3FBF8-A0F6-3C43-8285-0C8129FA1CCE}.Release|win32.ActiveCfg = Release|win32
+		{01C3FBF8-A0F6-3C43-8285-0C8129FA1CCE}.Release|win32.Build.0 = Release|win32
+		{01C3FBF8-A0F6-3C43-8285-0C8129FA1CCE}.MinSizeRel|win32.ActiveCfg = MinSizeRel|win32
+		{01C3FBF8-A0F6-3C43-8285-0C8129FA1CCE}.MinSizeRel|win32.Build.0 = MinSizeRel|win32
+		{01C3FBF8-A0F6-3C43-8285-0C8129FA1CCE}.RelWithDebInfo|win32.ActiveCfg = RelWithDebInfo|win32
+		{01C3FBF8-A0F6-3C43-8285-0C8129FA1CCE}.RelWithDebInfo|win32.Build.0 = RelWithDebInfo|win32
+		{D2C4517D-D162-3D57-A87F-F75A3BAD8FDB}.Debug|win32.ActiveCfg = Debug|win32
+		{D2C4517D-D162-3D57-A87F-F75A3BAD8FDB}.Debug|win32.Build.0 = Debug|win32
+		{D2C4517D-D162-3D57-A87F-F75A3BAD8FDB}.Release|win32.ActiveCfg = Release|win32
+		{D2C4517D-D162-3D57-A87F-F75A3BAD8FDB}.Release|win32.Build.0 = Release|win32
+		{D2C4517D-D162-3D57-A87F-F75A3BAD8FDB}.MinSizeRel|win32.ActiveCfg = MinSizeRel|win32
+		{D2C4517D-D162-3D57-A87F-F75A3BAD8FDB}.MinSizeRel|win32.Build.0 = MinSizeRel|win32
+		{D2C4517D-D162-3D57-A87F-F75A3BAD8FDB}.RelWithDebInfo|win32.ActiveCfg = RelWithDebInfo|win32
+		{D2C4517D-D162-3D57-A87F-F75A3BAD8FDB}.RelWithDebInfo|win32.Build.0 = RelWithDebInfo|win32
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1B6B7CE1-6583-38E0-8F7C-75EDF2DF808C}
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal

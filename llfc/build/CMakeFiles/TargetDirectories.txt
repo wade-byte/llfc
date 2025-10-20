@@ -1,0 +1,9 @@
+C:/Users/Administrator/Desktop/llfc_version/llfc/build/CMakeFiles/llfc.dir
+C:/Users/Administrator/Desktop/llfc_version/llfc/build/CMakeFiles/edit_cache.dir
+C:/Users/Administrator/Desktop/llfc_version/llfc/build/CMakeFiles/rebuild_cache.dir
+C:/Users/Administrator/Desktop/llfc_version/llfc/build/CMakeFiles/list_install_components.dir
+C:/Users/Administrator/Desktop/llfc_version/llfc/build/CMakeFiles/install.dir
+C:/Users/Administrator/Desktop/llfc_version/llfc/build/CMakeFiles/install/local.dir
+C:/Users/Administrator/Desktop/llfc_version/llfc/build/CMakeFiles/install/strip.dir
+C:/Users/Administrator/Desktop/llfc_version/llfc/build/CMakeFiles/llfc_autogen_timestamp_deps.dir
+C:/Users/Administrator/Desktop/llfc_version/llfc/build/CMakeFiles/llfc_autogen.dir

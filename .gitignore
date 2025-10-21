@@ -1,0 +1,10 @@
+server/build/
+*.vcxproj
+*.vcxproj.filters
+CMakeCache.txt
+Debug/
+Release/
+*.obj
+*.pdb
+*.ilk
+.cmake/
